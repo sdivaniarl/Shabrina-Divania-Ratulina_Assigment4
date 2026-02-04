@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d5c8d83fa6dd3d0063e531c2afb64cad {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d5c8d83fa6dd3d0063e531c2afb64cad" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d5c8d83fa6dd3d0063e531c2afb64cad = L.map(
+                "map_d5c8d83fa6dd3d0063e531c2afb64cad",
+                {
+                    center: [7.398333333333326, 3.877666666666662],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d4e6942994b6a7027a3d1a9f5de1597e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d4e6942994b6a7027a3d1a9f5de1597e.addTo(map_d5c8d83fa6dd3d0063e531c2afb64cad);
+        
+    
+            var marker_db8c8b05e0cf7104f3ef6c34c6e9b3c0 = L.marker(
+                [7.38222222222221, 3.91527777777777],
+                {
+}
+            ).addTo(map_d5c8d83fa6dd3d0063e531c2afb64cad);
+        
+    
+            var icon_4a1b0a8ed9875750c5ef0265e5cad85e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2ea675b6cf89d348226c0a1086f6860 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12fbc7867cf051bd434fc2c087b4cc90 = $(`<div id="html_12fbc7867cf051bd434fc2c087b4cc90" style="width: 100.0%; height: 100.0%;"><br>Susceptibility:Moderate<br>Kemiringan Lereng:60.503791809082 derajat<br>Curah Hujan:101.51561643835623 mm<br>TWI:-8.7584056854248</div>`)[0];
+                popup_a2ea675b6cf89d348226c0a1086f6860.setContent(html_12fbc7867cf051bd434fc2c087b4cc90);
+            
+        
+
+        marker_db8c8b05e0cf7104f3ef6c34c6e9b3c0.bindPopup(popup_a2ea675b6cf89d348226c0a1086f6860)
+        ;
+
+        
+    
+    
+                marker_db8c8b05e0cf7104f3ef6c34c6e9b3c0.setIcon(icon_4a1b0a8ed9875750c5ef0265e5cad85e);
+            
+    
+            var marker_6462990a0fda3b5b492d9afdf35b57ee = L.marker(
+                [7.42888888888888, 3.88777777777777],
+                {
+}
+            ).addTo(map_d5c8d83fa6dd3d0063e531c2afb64cad);
+        
+    
+            var icon_0959cedea331e6354e55719067440dc1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c20c2e26398b7ddc6b4b4b52e4ce26eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be319595db01bc9bbef5c4e8c038003b = $(`<div id="html_be319595db01bc9bbef5c4e8c038003b" style="width: 100.0%; height: 100.0%;"><br>Susceptibility:Moderate<br>Kemiringan Lereng:58.0071830749511 derajat<br>Curah Hujan:83.3953424657534 mm<br>TWI:-7.96603298187255</div>`)[0];
+                popup_c20c2e26398b7ddc6b4b4b52e4ce26eb.setContent(html_be319595db01bc9bbef5c4e8c038003b);
+            
+        
+
+        marker_6462990a0fda3b5b492d9afdf35b57ee.bindPopup(popup_c20c2e26398b7ddc6b4b4b52e4ce26eb)
+        ;
+
+        
+    
+    
+                marker_6462990a0fda3b5b492d9afdf35b57ee.setIcon(icon_0959cedea331e6354e55719067440dc1);
+            
+    
+            var marker_9023c812d229a744e3a78423ce0be63e = L.marker(
+                [7.42583333333333, 3.8675],
+                {
+}
+            ).addTo(map_d5c8d83fa6dd3d0063e531c2afb64cad);
+        
+    
+            var icon_f4cfb4b5efb22addb8c952d346c0abe5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_739acfc97175c6f7e62e23157c07ef8c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb199368627d0befd52c4c945ca62352 = $(`<div id="html_bb199368627d0befd52c4c945ca62352" style="width: 100.0%; height: 100.0%;"><br>Susceptibility:Low<br>Kemiringan Lereng:32.5125160217285 derajat<br>Curah Hujan:73.87342465753423 mm<br>TWI:-6.35200119018554</div>`)[0];
+                popup_739acfc97175c6f7e62e23157c07ef8c.setContent(html_bb199368627d0befd52c4c945ca62352);
+            
+        
+
+        marker_9023c812d229a744e3a78423ce0be63e.bindPopup(popup_739acfc97175c6f7e62e23157c07ef8c)
+        ;
+
+        
+    
+    
+                marker_9023c812d229a744e3a78423ce0be63e.setIcon(icon_f4cfb4b5efb22addb8c952d346c0abe5);
+            
+    
+            var marker_920d11f27603069258b7a32522975a39 = L.marker(
+                [7.39277777777777, 3.87194444444444],
+                {
+}
+            ).addTo(map_d5c8d83fa6dd3d0063e531c2afb64cad);
+        
+    
+            var icon_1adc18685216169688ac85ab16313318 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad45eb98b14e86e4d981cf6fd521ab24 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ad5ad7d6120d5be9ed61d631887b357 = $(`<div id="html_2ad5ad7d6120d5be9ed61d631887b357" style="width: 100.0%; height: 100.0%;"><br>Susceptibility:No_Flood<br>Kemiringan Lereng:57.6884651184082 derajat<br>Curah Hujan:71.06986301369864 mm<br>TWI:-7.26053953170776</div>`)[0];
+                popup_ad45eb98b14e86e4d981cf6fd521ab24.setContent(html_2ad5ad7d6120d5be9ed61d631887b357);
+            
+        
+
+        marker_920d11f27603069258b7a32522975a39.bindPopup(popup_ad45eb98b14e86e4d981cf6fd521ab24)
+        ;
+
+        
+    
+    
+                marker_920d11f27603069258b7a32522975a39.setIcon(icon_1adc18685216169688ac85ab16313318);
+            
+    
+            var marker_9fc0f2508a7fed0a44171b80d97868b8 = L.marker(
+                [7.36194444444444, 3.84583333333333],
+                {
+}
+            ).addTo(map_d5c8d83fa6dd3d0063e531c2afb64cad);
+        
+    
+            var icon_4cf1f91090cfc82aa010a8fda722eccb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_66fbae63ffdd926f284864457ca710dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cebf8460e8abb360475f4ade9ccbd731 = $(`<div id="html_cebf8460e8abb360475f4ade9ccbd731" style="width: 100.0%; height: 100.0%;"><br>Susceptibility:High<br>Kemiringan Lereng:52.1517677307128 derajat<br>Curah Hujan:78.52602739726025 mm<br>TWI:-5.1087622642517</div>`)[0];
+                popup_66fbae63ffdd926f284864457ca710dd.setContent(html_cebf8460e8abb360475f4ade9ccbd731);
+            
+        
+
+        marker_9fc0f2508a7fed0a44171b80d97868b8.bindPopup(popup_66fbae63ffdd926f284864457ca710dd)
+        ;
+
+        
+    
+    
+                marker_9fc0f2508a7fed0a44171b80d97868b8.setIcon(icon_4cf1f91090cfc82aa010a8fda722eccb);
+            
+</script>
+</html>
